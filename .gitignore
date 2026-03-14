@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual env and local caches
+.venv/
+.mplconfig/
+.tmp_move_test.txt
+
+# Project large assets (keep out of GitHub)
+data/
+models/
+artifacts/
+archive/
+
+# Large/binary artifacts
+*.zip
+*.h5
+*.keras
+*.safetensors
+*.model
+*.p
+*.gz
+*.pdf
+*.xlsx
+
+# OS / editor
+.DS_Store
+Thumbs.db
